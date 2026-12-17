@@ -13,8 +13,8 @@ No vendo herramientas complicadas: detecto los cuellos de botella de tu operativ
 ## Qué hago
 
 <p align="center">
-  <img src="assets/webs.svg" width="390" alt="Webs nuevas o renovadas, a la medida de tu negocio">
-  <img src="assets/sistemas.svg" width="390" alt="Sistemas con IA para las tareas del día a día que frenan a tu equipo">
+  <img src="assets/webs.svg" width="360" alt="Webs nuevas o renovadas, a la medida de tu negocio">
+  <img src="assets/sistemas.svg" width="360" alt="Sistemas con IA para las tareas del día a día que frenan a tu equipo">
 </p>
 
 ## Cómo pienso
@@ -28,8 +28,8 @@ Vengo del sector industrial, y de ahí me llevo una mentalidad muy directa y ori
 ## Proyectos propios
 
 <p align="center">
-  <a href="https://github.com/SubielaDev/AudioFlowMatrix"><img src="assets/audioflow.svg" width="390" alt="AudioFlow Matrix: router de audio de baja latencia para Windows, hecho en C++"></a>
-  <a href="https://github.com/SubielaDev/Keyflow-App"><img src="assets/keyflow.svg" width="390" alt="KeyFlow App: apps, cálculos y divisas en Windows, con Alt + Espacio"></a>
+  <a href="https://github.com/SubielaDev/AudioFlowMatrix"><img src="assets/audioflow.svg" width="360" alt="AudioFlow Matrix: router de audio de baja latencia para Windows, hecho en C++"></a>
+  <a href="https://github.com/SubielaDev/Keyflow-App"><img src="assets/keyflow.svg" width="360" alt="KeyFlow App: apps, cálculos y divisas en Windows, con Alt + Espacio"></a>
 </p>
 
 ## Tecnologías
