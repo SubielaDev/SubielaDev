@@ -1,64 +1,56 @@
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"> Hola, soy Alfonso Subiela 
-
-### 👨‍💻 Sobre mí
-
-> "La actitud es la diferencia entre saber hacerlo y querer hacerlo mejor."
-<br> 
-
-Soy un **Desarrollador 🧩 ** Vengo del sector industrial, donde aprendí el valor del **👷‍♂️trabajo duro y la disciplina🧹**, y he decidido redirigir mi carrera hacia mi verdadera pasión: la tecnología ⚡.
-
-Aunque mi experiencia técnica está despegando, mi experiencia laboral previa me ha dado madurez profesional.
-
-<br>**Lo que ofrezco:**
-![Curiosidad](https://img.shields.io/badge/-Curiosidad-yellow?style=flat-square)
-![Disciplina](https://img.shields.io/badge/-Disciplina-blue?style=flat-square)
-![Aprendizaje_Rápido](https://img.shields.io/badge/-Aprendizaje_Rápido-green?style=flat-square)
-![Trabajo_en_Equipo](https://img.shields.io/badge/-Trabajo_en_Equipo-orange?style=flat-square)
-<br>
- **En Transición:** 🏭 Industria ➡️ 💻 Desarrollo de Software.
-
----
-
-##  Tecnologías
-
-
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-
-
-
-## 📫 Contáctame
-
-<br>
- <p align="center">
-  <a href="https://www.linkedin.com/in/alfonso-subiela" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="40">
-  </a>
+<p align="center">
+  <img src="assets/portada.svg" width="100%" alt="Alfonso Subiela, Desarrollador y AI Partner para empresas">
 </p>
+
+**¡Hola!** Ayudo a negocios y profesionales a **ahorrar tiempo, optimizar procesos y aumentar su facturación** aplicando tecnología e Inteligencia Artificial de forma práctica.
+
+No vendo herramientas complicadas: detecto los cuellos de botella de tu operativa diaria y los elimino. Trabajo codo con codo contigo como tu socio tecnológico, para que tu equipo se centre en lo que realmente genera ingresos.
 
 <p align="center">
-  <a href="mailto:subiela.alfonso@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40">
-  </a>
+  <img src="assets/atasco.svg" width="100%" alt="Animación: el trabajo se acumula en un cuello de botella y, cuando se quita, vuelve a fluir">
 </p>
+
+## Qué hago
 
 <p align="center">
-  <a href="https://discord.com/users/annkka" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" height="40">
-  </a>
+  <img src="assets/webs.svg" width="390" alt="Webs nuevas o renovadas, a la medida de tu negocio">
+  <img src="assets/sistemas.svg" width="390" alt="Sistemas con IA para las tareas del día a día que frenan a tu equipo">
 </p>
 
+## Cómo pienso
 
+Vengo del sector industrial, y de ahí me llevo una mentalidad muy directa y orientada a resultados.
 
- 
+<p align="center">
+  <img src="assets/principio.svg" width="100%" alt="Si algo no mejora tu eficiencia o tu cuenta de resultados, no sirve.">
+</p>
 
+## Proyectos propios
+
+<p align="center">
+  <a href="https://github.com/SubielaDev/AudioFlowMatrix"><img src="assets/audioflow.svg" width="390" alt="AudioFlow Matrix: router de audio de baja latencia para Windows, hecho en C++"></a>
+  <a href="https://github.com/SubielaDev/Keyflow-App"><img src="assets/keyflow.svg" width="390" alt="KeyFlow App: apps, cálculos y divisas en Windows, con Alt + Espacio"></a>
+</p>
+
+## Tecnologías
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-22261F?style=for-the-badge&logo=python&logoColor=C6F432" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-22261F?style=for-the-badge&logo=flask&logoColor=C6F432" alt="Flask">
+  <img src="https://img.shields.io/badge/C++-22261F?style=for-the-badge&logo=cplusplus&logoColor=C6F432" alt="C++">
+  <img src="https://img.shields.io/badge/JavaScript-22261F?style=for-the-badge&logo=javascript&logoColor=C6F432" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-22261F?style=for-the-badge&logo=html5&logoColor=C6F432" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-22261F?style=for-the-badge&logo=css&logoColor=C6F432" alt="CSS">
+  <img src="https://img.shields.io/badge/Bootstrap-22261F?style=for-the-badge&logo=bootstrap&logoColor=C6F432" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/WordPress-22261F?style=for-the-badge&logo=wordpress&logoColor=C6F432" alt="WordPress">
+  <img src="https://img.shields.io/badge/SQLite-22261F?style=for-the-badge&logo=sqlite&logoColor=C6F432" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-22261F?style=for-the-badge&logo=git&logoColor=C6F432" alt="Git">
+</p>
+
+## ¿Dónde está perdiendo tiempo o dinero tu negocio?
+
+Escríbeme por LinkedIn y analizamos tu caso.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alfonso-subiela"><img src="assets/contacto.svg" width="360" alt="Cuéntame tu caso"></a>
+</p>
