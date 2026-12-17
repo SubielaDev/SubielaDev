@@ -25,6 +25,14 @@ Vengo del sector industrial, y de ahí me llevo una mentalidad muy directa y ori
   <img src="assets/principio.svg" width="100%" alt="Si algo no mejora tu eficiencia o tu cuenta de resultados, no sirve.">
 </p>
 
+## Ganamos los dos
+
+Cuando quitamos un cuello de botella y eso se convierte en dinero para tu negocio, ganamos los dos: **tú facturas más y yo crezco contigo**. Por eso me centro en lo que de verdad se nota en tu cuenta de resultados.
+
+<p align="center">
+  <img src="assets/ganamos.svg" width="100%" alt="Si tú ganas, yo gano. Dos líneas planas que, al quitar el atasco, suben juntas: primero la tuya y después la mía.">
+</p>
+
 ## Proyectos propios
 
 <p align="center">
