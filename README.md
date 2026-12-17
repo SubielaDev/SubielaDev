@@ -40,19 +40,12 @@ Cuando quitamos un cuello de botella y eso se convierte en dinero para tu negoci
   <a href="https://github.com/SubielaDev/Keyflow-App"><img src="assets/keyflow.svg" width="360" alt="KeyFlow App: apps, cálculos y divisas en Windows, con Alt + Espacio"></a>
 </p>
 
-## Tecnologías
+## Lo que buscamos
+
+La tecnología es solo el medio. Lo que importa es lo que cambia en tu negocio:
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-22261F?style=for-the-badge&logo=python&logoColor=C6F432" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-22261F?style=for-the-badge&logo=flask&logoColor=C6F432" alt="Flask">
-  <img src="https://img.shields.io/badge/C++-22261F?style=for-the-badge&logo=cplusplus&logoColor=C6F432" alt="C++">
-  <img src="https://img.shields.io/badge/JavaScript-22261F?style=for-the-badge&logo=javascript&logoColor=C6F432" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-22261F?style=for-the-badge&logo=html5&logoColor=C6F432" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-22261F?style=for-the-badge&logo=css&logoColor=C6F432" alt="CSS">
-  <img src="https://img.shields.io/badge/Bootstrap-22261F?style=for-the-badge&logo=bootstrap&logoColor=C6F432" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/WordPress-22261F?style=for-the-badge&logo=wordpress&logoColor=C6F432" alt="WordPress">
-  <img src="https://img.shields.io/badge/SQLite-22261F?style=for-the-badge&logo=sqlite&logoColor=C6F432" alt="SQLite">
-  <img src="https://img.shields.io/badge/Git-22261F?style=for-the-badge&logo=git&logoColor=C6F432" alt="Git">
+  <img src="assets/resultados.svg" width="100%" alt="Más tiempo, menos atascos, más ingresos">
 </p>
 
 ## ¿Dónde está perdiendo tiempo o dinero tu negocio?
